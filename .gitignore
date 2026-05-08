@@ -1,0 +1,12 @@
+__pycache__/
+.env
+.venv/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+logs/sessions.jsonl
+logs/experiment_results.json
+logs/empirical_baselines.json
+pdf_text.txt
+sn-article (14).pdf

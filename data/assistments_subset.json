@@ -1,0 +1,170 @@
+{
+  "topics": [
+    {
+      "topic": "derivatives",
+      "skill_name": "Calculus: Differentiation",
+      "p_correct_prior": 0.45,
+      "misconceptions": [
+        {
+          "text": "I think the derivative is just the y-value of the function.",
+          "prob": 0.4
+        },
+        {
+          "text": "Do you just divide y by x?",
+          "prob": 0.3
+        },
+        {
+          "text": "The derivative is the average speed over the whole time, right?",
+          "prob": 0.3
+        }
+      ]
+    },
+    {
+      "topic": "chain rule",
+      "skill_name": "Calculus: Chain Rule",
+      "p_correct_prior": 0.35,
+      "misconceptions": [
+        {
+          "text": "Do you just multiply the derivatives of the inside and outside separately?",
+          "prob": 0.5
+        },
+        {
+          "text": "I think you add the derivative of the inside to the outside.",
+          "prob": 0.3
+        },
+        {
+          "text": "I don't know what to do with the inner function.",
+          "prob": 0.2
+        }
+      ]
+    },
+    {
+      "topic": "integration",
+      "skill_name": "Calculus: Definite Integrals",
+      "p_correct_prior": 0.4,
+      "misconceptions": [
+        {
+          "text": "Isn't the integral just the opposite of the derivative?",
+          "prob": 0.5
+        },
+        {
+          "text": "Is it just the area of a rectangle?",
+          "prob": 0.3
+        },
+        {
+          "text": "I always forget to add the +C.",
+          "prob": 0.2
+        }
+      ]
+    },
+    {
+      "topic": "limits",
+      "skill_name": "Calculus: Limits",
+      "p_correct_prior": 0.5,
+      "misconceptions": [
+        {
+          "text": "If you plug the number in and it's 0/0, then the limit doesn't exist.",
+          "prob": 0.6
+        },
+        {
+          "text": "The limit is just whatever the function equals at that point.",
+          "prob": 0.4
+        }
+      ]
+    },
+    {
+      "topic": "eigenvalues",
+      "skill_name": "Linear Algebra: Eigenvalues",
+      "p_correct_prior": 0.3,
+      "misconceptions": [
+        {
+          "text": "Are eigenvalues just the numbers on the diagonal of the matrix?",
+          "prob": 0.5
+        },
+        {
+          "text": "I don't get what the lambda represents physically.",
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "topic": "series",
+      "skill_name": "Calculus: Infinite Series",
+      "p_correct_prior": 0.25,
+      "misconceptions": [
+        {
+          "text": "If the terms get smaller, the series always converges.",
+          "prob": 0.7
+        },
+        {
+          "text": "I don't see how adding infinite things can equal a finite number.",
+          "prob": 0.3
+        }
+      ]
+    },
+    {
+      "topic": "permutations",
+      "skill_name": "Combinatorics: Permutations",
+      "p_correct_prior": 0.55,
+      "misconceptions": [
+        {
+          "text": "I mix up combinations and permutations. Order doesn't matter here, right?",
+          "prob": 0.6
+        },
+        {
+          "text": "Is it just n times r?",
+          "prob": 0.4
+        }
+      ]
+    },
+    {
+      "topic": "quadratic formula",
+      "skill_name": "Algebra: Quadratics",
+      "p_correct_prior": 0.65,
+      "misconceptions": [
+        {
+          "text": "I always forget the minus sign in front of the b.",
+          "prob": 0.4
+        },
+        {
+          "text": "Can you use this even if there's no c term?",
+          "prob": 0.3
+        },
+        {
+          "text": "What if the part under the square root is negative?",
+          "prob": 0.3
+        }
+      ]
+    },
+    {
+      "topic": "linear systems",
+      "skill_name": "Algebra: Systems of Equations",
+      "p_correct_prior": 0.6,
+      "misconceptions": [
+        {
+          "text": "If the lines are parallel, does that mean infinite solutions?",
+          "prob": 0.5
+        },
+        {
+          "text": "I can only solve it if they intersect at integers.",
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "topic": "probability",
+      "skill_name": "Statistics: Independent Events",
+      "p_correct_prior": 0.5,
+      "misconceptions": [
+        {
+          "text": "If a coin lands heads 5 times, tails is definitely due next.",
+          "prob": 0.6
+        },
+        {
+          "text": "Do you add the probabilities instead of multiplying?",
+          "prob": 0.4
+        }
+      ]
+    }
+  ]
+}

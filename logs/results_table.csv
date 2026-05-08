@@ -1,0 +1,6 @@
+Condition,R_total (mean),R_co (mean),Unchecked %,Avg PPS,Avg SDI,N sessions
+control,0.8311,0.8667,100.0,1.0,0.0,3
+baseline_a,0.8724,0.95,100.0,1.0,0.0,3
+baseline_b,0.6265,0.84,0.0,0.918,0.0912,3
+spt_full,0.8795,0.96,0.0,1.0,0.0,3
+ext_baseline,0.8778,0.94,100.0,1.0,0.0,3

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "md_001",
+    "topic": "derivatives",
+    "student_query": "What exactly is a derivative?",
+    "human_tutor_response": "Hi there! Think of a derivative as a way to measure how fast something is changing at one exact moment. For example, if you're driving, your speedometer tells you your speed at that specific second. That's a derivative! Does that make sense?"
+  },
+  {
+    "id": "md_002",
+    "topic": "chain rule",
+    "student_query": "How does the chain rule work for composite functions?",
+    "human_tutor_response": "Great question. The chain rule is used when you have a function inside another function, like Russian nesting dolls. You take the derivative of the outside function, leaving the inside alone, and then multiply by the derivative of the inside. Have you tried an example like (2x+1)^2?"
+  },
+  {
+    "id": "md_003",
+    "topic": "integration",
+    "student_query": "What is the physical meaning of a definite integral?",
+    "human_tutor_response": "A definite integral essentially adds up many tiny slices to find a total amount. Physically, if you have a graph of speed over time, the area under that curve gives you the total distance traveled. What do you think would happen if the speed was negative?"
+  }
+]

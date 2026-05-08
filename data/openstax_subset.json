@@ -1,0 +1,27 @@
+[
+  {
+    "chunk_id": "os_calc_01",
+    "text": "The derivative of a function f(x) at a point x=a is defined as the limit of the difference quotient as h approaches zero. It geometrically represents the slope of the tangent line to the curve at that point, characterizing the instantaneous rate of change.",
+    "source": "OpenStax Calculus Volume 1, Section 3.1"
+  },
+  {
+    "chunk_id": "os_calc_02",
+    "text": "The chain rule states that the derivative of a composite function f(g(x)) is the derivative of the outer function evaluated at the inner function, multiplied by the derivative of the inner function: f'(g(x)) * g'(x).",
+    "source": "OpenStax Calculus Volume 1, Section 3.6"
+  },
+  {
+    "chunk_id": "os_calc_03",
+    "text": "A definite integral represents the signed area of the region bounded by its graph and the x-axis. It is defined as the limit of Riemann sums as the partition size approaches zero. Physically, integrating a rate of change yields the net change in a quantity.",
+    "source": "OpenStax Calculus Volume 1, Section 5.2"
+  },
+  {
+    "chunk_id": "os_alg_01",
+    "text": "The quadratic formula, x = (-b \u00b1 \u221a(b\u00b2 - 4ac)) / 2a, provides the solution(s) to any quadratic equation in the standard form ax\u00b2 + bx + c = 0. The discriminant, b\u00b2 - 4ac, determines the number and nature of the roots.",
+    "source": "OpenStax College Algebra, Section 2.5"
+  },
+  {
+    "chunk_id": "os_linalg_01",
+    "text": "An eigenvector of a square matrix A is a non-zero vector v such that Av = \u03bbv, where \u03bb is a scalar known as the eigenvalue. Geometrically, the linear transformation A only stretches or compresses the eigenvector without changing its direction.",
+    "source": "OpenStax Linear Algebra (Mock), Section 6.1"
+  }
+]
